@@ -7,7 +7,7 @@ Bem vindo ao meu dotfiles-conf wiki!
 |**_Splint_**|`Ctrl`|`w` + `n`|Divide janela atual na horizontal|
 |**_Splint_**|`Ctrl`|`w` + `v`|Divide janela atual na vertical|
 |**_Splint_**|`Ctrl`|`w` + `c`|Fecha splint focado|
-|**_Splint_**|Precionado `Ctrl`|`j` ou `k` ou `h` ou `l`|para navegar entre os splinters|
+|**_Splint_**|Press `Ctrl`|`j` ou `k` ou `h` ou `l`|para navegar entre os splinters|
 |**_Splint_**|`,`|`F11` ou `F12`|Para travar/destravar as divisões e poder/desfazer mover ao mesmo tempo|
 |**_Easymotion_**|`,`|`s`|Digite a letra que esta na palavra mostrada na tela e aperte enter|
 |**_fzf_**|`,`|`e`|Abre um arquivo que esta dentro de uma pasta com fuzzy|
