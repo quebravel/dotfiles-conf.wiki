@@ -1,4 +1,6 @@
 Bem vindo ao meu dotfiles-conf wiki!
+***
+
 
 ## Atalhos do meu vim
 |Plug/Recurso|Tecla|Combinação|Descrição|
