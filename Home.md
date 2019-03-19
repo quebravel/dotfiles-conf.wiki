@@ -44,8 +44,29 @@ Bem vindo ao meu dotfiles-conf wiki!
 || `,` |z| Vai para Buffer da esquerda|
 || `,` |c| Fecha Buffer atual|
 
-# tab
+# tab modo visual
 |Plug/Recurso|Tecla|Combinação|Descrição|
 |:---|:---|:---|:---|
-|||`>` + `>`|tab em modo visual para a direira|
-|||`<` + `<`|tab em modo visual para a esquerda|
+|||`>` + `>`|tab para a direira|
+|||`<` + `<`|tab para a esquerda|
+
+# tab modo inserção
+|Plug/Recurso|Tecla|Combinação|Descrição|
+|:---|:---|:---|:---|
+|||`ctrl` + `t`|tab para a direira|
+|||`ctrl` + `d`|tab para a esquerda|
+
+# atalhos para modificar palavras enquanto modo visual...
+|Plug/Recurso|Tecla|Combinação|Descrição|
+|:---|:---|:---|:---|
+|||`c` + `i` + `w` | modifica uma palavra|
+|||`c` + `i` + `p` | modifica um parágrafo|
+|||`c` + `i` + `s` | modifica uma sentença|
+||| `shift` + `C` | modifica até o final da linha|
+
+# selecionando com modo visual
+|Plug/Recurso|Tecla|Combinação|Descrição|
+|:---|:---|:---|:---|
+||| `v` + `i` + `w` | seleciona uma palavra modo visual|
+||| `v` + `i` + `p` | seleciona um paragrafo|
+
