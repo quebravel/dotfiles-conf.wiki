@@ -3,6 +3,7 @@ Bem vindo ao meu dotfiles-conf wiki!
 
 
 ## Atalhos do meu vim
+
 |Plug/Recurso|Tecla|Combinação|Descrição|
 |:---|:---|:---|:---|
 |**_NerdTree_**| `F3` |`s` ou `v`|Abre arquivo na horizontal ou vertical|
@@ -17,4 +18,17 @@ Bem vindo ao meu dotfiles-conf wiki!
 |**_vim_**|`Ctrl`|`p`|Auto completar|
 |**_vim_**|`,`|`b`|Jeito antigo de navegar entre buffers|
 |**_vim_**|`,`|`sh`|Execulta shell em um buffer no vim|
+
+# git
+|Plug/Recurso|Tecla|Combinação|Descrição|
+|:---|:---|:---|:---|
+|Git| `,` | `g` + `a` | Git write|
+|Git| `,` | `g` + `c` | Git commit|
+|Git| `,` | `g` + `s` | Git status|
+|Git| `,` | `g` + `b` | Git blame|
+|Git| `,` | `g` + `d` | Git vdiff|
+|Git| `,` | `g` + `r` | Git remove|
+|Git| `,` | `g` + `s` + `h` | Git push|
+|Git| `,` | `g` + `l` + `l` | Git pull|
+
 
