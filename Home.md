@@ -18,10 +18,3 @@ Bem vindo ao meu dotfiles-conf wiki!
 |**_vim_**|`,`|`b`|Jeito antigo de navegar entre buffers|
 |**_vim_**|`,`|`sh`|Execulta shell em um buffer no vim|
 
-ctrl + w + n = novo splint horizontal
-ctrl + w + v = novo splint vertical
-ctrl + w + c = fecha splint
-ctrl + j = movimenta-se para baixo
-ctrl + k = movimenta-se para cima
-ctrl + h = movimenta-se para esquerda
-ctrl + l = movimenta-se para direita
