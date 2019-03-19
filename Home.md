@@ -22,13 +22,30 @@ Bem vindo ao meu dotfiles-conf wiki!
 # git
 |Plug/Recurso|Tecla|Combinação|Descrição|
 |:---|:---|:---|:---|
-|Git| `,` | `g` + `a` | Git write|
-|Git| `,` | `g` + `c` | Git commit|
-|Git| `,` | `g` + `s` | Git status|
-|Git| `,` | `g` + `b` | Git blame|
-|Git| `,` | `g` + `d` | Git vdiff|
-|Git| `,` | `g` + `r` | Git remove|
-|Git| `,` | `g` + `s` + `h` | Git push|
-|Git| `,` | `g` + `l` + `l` | Git pull|
+|| `,` | `g` + `a` | Git write|
+|| `,` | `g` + `c` | Git commit|
+|| `,` | `g` + `s` | Git status|
+|| `,` | `g` + `b` | Git blame|
+|| `,` | `g` + `d` | Git vdiff|
+|| `,` | `g` + `r` | Git remove|
+|| `,` | `g` + `s` + `h` | Git push|
+|| `,` | `g` + `l` + `l` | Git pull|
 
+# scrollbind
+|Plug/Recurso|Tecla|Combinação|Descrição|
+|:---|:---|:---|:---|
+||`,`|F11|Liga o scroll sincronizado na divisão de tela|
+||`,`|F12|Desliga o scroll sincronizado na divisão de tela|
 
+# buffer
+|Plug/Recurso|Tecla|Combinação|Descrição|
+|:---|:---|:---|:---|
+|| `,` |x| Vai para o Buffer da direita|
+|| `,` |z| Vai para Buffer da esquerda|
+|| `,` |c| Fecha Buffer atual|
+
+# tab
+|Plug/Recurso|Tecla|Combinação|Descrição|
+|:---|:---|:---|:---|
+|||`>` + `>`|tab em modo visual para a direira|
+|||`<` + `<`|tab em modo visual para a esquerda|
