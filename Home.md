@@ -79,5 +79,5 @@ Bem vindo ao meu dotfiles-conf wiki!
 # ver mudanças com o git no neovim
 |Plug/Recurso|Tecla|Combinação|Descrição|
 |:---|:---|:---|:---|
-||| `,` + `g` | mostra um histórico  de modificações gerais|
-||| `,` + `G` | mostra um histórico  de modificações no arquivo local|
+|| `,` | `g` | mostra um histórico  de modificações gerais|
+|| `,` | `G` | mostra um histórico  de modificações no arquivo local|
