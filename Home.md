@@ -76,3 +76,8 @@ Bem vindo ao meu dotfiles-conf wiki!
 ||| `v` + `i` + `w` | seleciona uma palavra modo visual|
 ||| `v` + `i` + `p` | seleciona um paragrafo|
 
+# ver mudanças com o git no neovim
+|Plug/Recurso|Tecla|Combinação|Descrição|
+|:---|:---|:---|:---|
+||| `,` + `g` | mostra um histórico  de modificações gerais|
+||| `,` + `G` | mostra um histórico  de modificações no arquivo local|
