@@ -6,7 +6,7 @@ Bem vindo ao meu dotfiles-conf wiki!
 
 |Plug/Recurso|Tecla|Combinação|Descrição|
 |:---|:---|:---|:---|
-|**_NerdTree_**| `F3` |F3 abre o NerdTree|
+|**_NerdTree_**||`F3` |F3 abre o NerdTree|
 |**_NerdTree_**||`i` ou `s`|Abre arquivo na horizontal ou vertical|
 |**_Splint_**|`Ctrl` | `w`  `n`|Divide janela atual na horizontal|
 |**_Splint_**|`Ctrl` | `w`  `v`|Divide janela atual na vertical|
