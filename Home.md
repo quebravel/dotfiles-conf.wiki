@@ -50,6 +50,8 @@ Bem vindo ao meu dotfiles-conf wiki!
 || `,` |x| Vai para o Buffer da direita|
 || `,` |z| Vai para Buffer da esquerda|
 || `,` |c| Fecha Buffer atual|
+|| `\` |o| Abrir arquivos recentes|
+
 
 # tab modo visual
 |Plug/Recurso|Tecla|Combinação|Descrição|
